@@ -1,8 +1,6 @@
 # TRACE2.0 - Lineage Tracing
 
-Code and materials from paper **"Directed evolution of CRISPR-Cas spacer acquisition
-machinery enables noninvasive biological recording and lineage tracing in the
-mammalian gut"** Yim and Jang et al., *Nature Chemical Biology* [In revision].
+Code and materials from paper **"Evolved Cas1–Cas2 enables noninvasive recording and lineage tracing in the gut"** Yim and Jang et al., *Nature Chemical Biology* (2026).
 
 <p> The full paper and supplementary information can be accessed [here](URL_TO_PAPER). </p>
 <p> Raw sequencing data can be found at NCBI SRA under PRJNA1498595. </p>
